@@ -1,0 +1,9 @@
+{
+ "version": "1.8",
+ "file": "DLS_BookDuplicateChecker_1.8.exe",
+ "size": 28293768,
+ "sha256": "8ebdebd9f97fade6c71ea657cec3fa3566c3b8fc230601e166ed3110ef104da5",
+ "notes": [
+  "청구기호를 적은 그대로 검색 (검색창에 줄표(-)가 저절로 들어가지 않음)"
+ ]
+}
